@@ -7,6 +7,8 @@
 ![Playwright](https://img.shields.io/badge/e2e-Playwright-2ead33)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
+> **A Vendreel project.** Originally published at [stanisic-dev/creative-forge](https://github.com/stanisic-dev/creative-forge) by Stanišić and mirrored here by Stefan Ristić ([esardev](https://github.com/esardev)), co-founder of [Vendreel](https://vendreel.com). The commit history and the MIT license are unchanged.
+
 Set up a brand kit once, pick a template, and get the same message as an Instagram carousel, a story, a LinkedIn
 PDF, six IAB banners, a YouTube thumbnail and an Open Graph image. Feed it a CSV and it makes one creative per
 row and hands you a ZIP. The renderer is deterministic: a PNG exported in the browser and the same creative
